@@ -6713,3 +6713,9 @@ Capacities above; tall 2.5 lb → P1 4 apps (0.667×3 + 0.5), P2 3 (0.9, 0.9, 0.
 - New `#ce-choose` line ("Choose your report to begin.", `role="status"`) shows until a report is picked. `ceUpdate()` now shows `#ce-unsupported` only for `wp-other` or `vce` (with nothing picked it would otherwise have shown the "use the full version" message).
 - Samples still pick their report; Start Over / `resetAllFields()` returns to the blank question.
 - Verified (headless Chromium, `scratchpad/ce/ce152.js`): fresh page shows only the question + prompt; each of the five choices shows the right steps or message; sample + reset; axe 0. `t345.js` keyboard test now picks the report first (golden 54.7 holds; print matrix SAME). CE garden (`ceg146.json`) and lawn (`base141.json`) snapshots unchanged; pdvg/pdvg2 pass; `test2.js` same as v14.6 (its one FAIL is the known blank-N case, N required by decision).
+
+## v15.3 · 2026-12-22 — Compact Edition: About & Instructions link moved to the top
+
+- User request: About & Instructions didn't appear in the Compact Edition. The link existed (`.ce-foot`, bottom of the CE panel) but wasn't noticed. User chose to keep it as a link that opens About in the full version, moved up.
+- Now `.ce-about` sits right under the CE intro, above the example-report buttons: bold "About & Instructions" (`openAboutFromCE()`, unchanged) plus a note "(opens in the full version; use 'Switch to the Compact Edition' at the top to come back)". `.ce-foot` removed; print rule now hides `.ce-about`.
+- Verified (headless Chromium): link visible at the top; click switches to full mode with the About tab active and focus on its tab button; axe 0; no horizontal scroll at 380 px; hidden in CE print; no page errors.
