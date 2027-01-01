@@ -6744,3 +6744,11 @@ The developer's answers to the step 8 form: shopping card follows VCE's table; M
 - README v4.9: new card-rules table; program tables show Program 2 September 0.9 and yearly 3.4 / 1.8; November cited to Note 17/SPES-670; cap wording split Virginia/VCE; change note.
 - Verified: syntax 0; part2 C1, C3–C13 pass (C2 only 0.001 rounding); plan rows = totals (5 plans); CE = full; axe 0 on 6 lawn screens; custom-plan safety warnings still fire; card output checked for all P/K combinations incl. new lawns, one-rating cases, Waypoint Optimum (208 + note) vs VCE M+ (206). Sentence diff v15.4→v15.5: 105 removed, 123 added (`v15.5_changed_sentences.md`).
 - Not committed yet. Open: link check (needs Chrome), soil-scientist list in `Lawn_Discrepancy_Log.md`, garden round.
+
+## History rewrite · 2026-12-31 — names, addresses and lab IDs removed from every commit (no `index.html` change, stays v15.5)
+
+- User request after the v15.5 push. Rewrote all 165 commits with `git filter-repo --replace-text` (also commit messages) and force-pushed `main` (new head `6f08cf5`).
+- Removed: one resident street address; five lab/report ID numbers; resident first and last names next to sample reports (ten people, including the developer); two town names tied to them; one county/submission code. Surnames became generic labels ("flower report A", "lawn report C", "report D"…), full names became "a resident", the old sample function name became `prefillSampleLawn`, and the developer's first name became "the developer".
+- Kept: author names of cited publications, and the VCE and Waypoint lab mailing addresses.
+- Verified: none of the removed strings appear anywhere in `git log --all -p` or commit messages; current `index.html` byte-identical before and after; syntax clean.
+- Caveats: anyone else's clone still has the old history; GitHub can serve old commits by their old ID for a while, and GitHub Support can purge cached views on request. A backup of the pre-rewrite history was kept only in this session's workspace.
