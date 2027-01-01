@@ -69,11 +69,13 @@ VCE doesn't recommend copper for any crop; Waypoint names copper sulfate. The ap
 ### GD-12 Zinc and copper: dry vs. dissolved (open since v13.4)
 No source was found for dissolving zinc or copper sulfate for soil application; Waypoint says broadcast and mix in. The app follows Waypoint. **Status:** open, low priority.
 
-### GD-13 Rose rate and cutoff (rate decided F3)
-Note 19: monthly March–August, no rate. NC State: 0.10–0.20 lb N every 4 weeks; the app uses 0.15. The August 15 stop isn't in Note 19. **Status:** rate decided; cutoff source to confirm (GF-16).
+### GD-13 Rose rate and cutoff
+Note 19: monthly March–August, no rate. The app uses VCE's guidebook rate, 0.2 lb N per 100 sq. ft. per monthly application (app v15.7, replacing F3's 0.15). Cutoff: UMD Extension, *Growing Roses in Maryland*, "not after early August" (app v15.8; NC State's roses publication was withdrawn). **Status:** decided; on the soil-scientist list with GD-19.
+
+Late season (added 2027-01-01): an NC State county page (Buncombe, *Garden Chores in August*, 2025) says a quick-release fertilizer can give fall or reblooming roses a late-season boost, against UMD's early-August stop. NC State ranks above UMD under the source order, but this is a county newsletter item, not a publication, and VCE's own schedule runs monthly through August. **Status:** decided 2027-01-01 — keep the early-August stop (developer decision). **On the soil-scientist list:** should reblooming roses get a late-season feeding in Virginia?
 
 ### GD-14 Bulb rate
-No VCE rate. NC State county pages: 4 lb 10-10-10 per 100 sq. ft. at planting and at emergence (0.4 lb N). **Status:** to re-fetch in Part 4.
+No live VCE rate (426-201 *Flowering Bulbs* withdrawn). NC State Franklin County (live, 2023): 4 lb 10-10-10 per 100 sq. ft. at planting and at emergence (0.4 lb N). Clemson HGIC *Spring-Flowering Bulbs* (live): 1–2 lb 10-10-10 per 100 sq. ft. at the same two times (0.10–0.20 lb N), a quarter to half of NC State's amount. **Status:** decided 2027-01-01 — app keeps NC State's 0.4 and shows Clemson's figure in the bulb note and About (app v16.0). **On the soil-scientist list:** which rate suits Virginia bulbs?
 
 ### GD-15 Annual flowers: half-rate mid-season application
 No rate in Note 19; the source for the half rate isn't named. **Status:** open.
@@ -96,3 +98,7 @@ Note 1: recommendations may be used for the same crop for two to three years. Th
 - **App:** 0.1 for annuals and perennials, 0.15 per month for roses, 0.4 for bulbs (NC State).
 - **Question:** VCE's lab gives flowers the same nitrogen as vegetables; UMD gives half. Which should the default follow when the report's own N isn't entered? (A VCE user who enters the report's N gets VCE's figure either way.)
 - **Status:** decided 2026-12-31 — follow VCE: annuals and perennials 0.2 (app v15.6). Roses changed to VCE's 0.2 per month in app v15.7 (2027-01-01, developer decision); bulbs stay 0.4 (NC State). On the soil-scientist list.
+
+### GD-20 Organic product nitrogen content
+The app's typical N% figures (blood meal 13, cottonseed meal 7-3-2, feather meal 10; Rutgers FS626 and others) differ from NC State Extension Gardener Handbook ch. 17 (10, 6-4-1.5, 11). NC State doesn't list bat guano; Clemson's guano is a high-phosphorus 3-10-1. **Status:** decided 2027-01-01 (app v16.1) — every nitrogen product now has an "N % on your bag" box that starts with the app's current typical figure and the user can change; bat guano removed from the list.
+

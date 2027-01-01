@@ -1,6 +1,6 @@
 # 🌱 Soil Test Report Assistant
 
-![Version](https://img.shields.io/badge/version-5.3-2c5f3e) ![Build](https://img.shields.io/badge/build-single%20HTML%20file-3d8b5f) ![Sources](https://img.shields.io/badge/built%20from-VCE%20publications-b8862f) ![Region](https://img.shields.io/badge/region-Virginia%20%C2%B7%20Zone%207b-33688f)
+![Version](https://img.shields.io/badge/version-5.6-2c5f3e) ![Build](https://img.shields.io/badge/build-single%20HTML%20file-3d8b5f) ![Sources](https://img.shields.io/badge/built%20from-VCE%20publications-b8862f) ![Region](https://img.shields.io/badge/region-Virginia%20%C2%B7%20Zone%207b-33688f)
 
 > **No more guessing what to feed your lawn or garden.**
 
@@ -216,7 +216,7 @@ The calculator applies VCE's three-to-four-week timing rule: a nitrogen applicat
 
 ### Nitrogen sources
 
-Both synthetic and organic sources are available. Calcium nitrate (15.5-0-0) also supplies calcium (blossom end rot and tip burn are mainly caused by uneven watering, not a soil calcium shortage). Organic options include blood meal (medium-rapid release), fish meal, feather meal (slow release), soybean meal (7-1.5-2), cottonseed meal (7-3-2), poultry manure, and bat guano. VCE Soil Test Note 19's own flat rates (e.g. 5 lbs blood meal per 100 sq. ft.) are offered as a bypass that skips the percentage calculation entirely.
+Both synthetic and organic sources are available. Calcium nitrate (15.5-0-0) also supplies calcium (blossom end rot and tip burn are mainly caused by uneven watering, not a soil calcium shortage). Organic options include blood meal (medium-rapid release), fish meal, feather meal (slow release), soybean meal (7-1.5-2), cottonseed meal (7-3-2), and poultry manure. Nitrogen content varies by brand, so each product has a box for the N % printed on your bag; it starts with a typical figure that you can change, and the amounts follow it `README v5.6`. Bat guano was removed (no source in the NC State or Clemson tables lists it as a nitrogen source). VCE Soil Test Note 19's own flat rates (e.g. 5 lbs blood meal per 100 sq. ft.) are offered as a bypass that skips the percentage calculation entirely.
 
 ### Volume estimates and bulk density
 
@@ -239,7 +239,7 @@ For annual beds, perennial borders, rose gardens, and spring-flowering bulbs. Th
 | Annual flowers | 0.20 lbs/100 sq. ft. preplant `changed README v5.0` | Optional mid-season application at half the preplant amount |
 | Perennial flowers | 0.20 lbs/100 sq. ft. spring only `changed README v5.0` | Compost often sufficient once established |
 | Roses | 0.20 lbs/100 sq. ft. each month `changed README v5.1` | Six applications, March–early August (VCE Note 19); none after early August (UMD Extension) `changed README v5.2`. Rate: VCE's report figure for roses |
-| Spring-flowering bulbs | 0.40 lbs/100 sq. ft. | At planting + at emergence (the emergence feeding helps next year's bulbs, not this season's flowers); **never after flowering** |
+| Spring-flowering bulbs | 0.40 lbs/100 sq. ft. (NC State); Clemson's lower 0.10–0.20 is shown for comparison `README v5.4` | At planting + at emergence (the emergence feeding helps next year's bulbs, not this season's flowers); **never after flowering** |
 
 > 🌼 **Avoid excess nitrogen** — it produces lush foliage at the direct expense of blooms.
 
@@ -322,7 +322,9 @@ Plus the per-crop 426-series vegetable guides (tomatoes, potatoes, sweet corn, b
 - 🌿 **Penn State Extension** — *Turfgrass Fertilization: A Basic Guide* and *Enhanced Efficiency Nitrogen Fertilizers for Turfgrasses* (P. Landschoot): label names for slow-release nitrogen, stabilized urea is quick-release, release mechanisms of coated vs. methylene-urea products `added README v2.4`. Also independently confirms both halves of the organic-matter N credit formula: total N held per 1% organic matter ("Managing Soil Health: Concepts and Practices," C. White) and typical annual mineralization rate ("Nutrient Management to Improve Nitrogen Efficiency and Reduce Environmental Loss," D. Beegle) `added README v2.2`
 - 🌿 **Clemson HGIC** — sidedress guidance; calcium nitrate; tree & shrub timing (ANSI A300)
 - 🌿 **Rutgers NJAES** — FS626 organic fertilizer N% and release rates (NPK content only — not a bulk-density source); FS1220 spring bulbs
-- 🌿 **NC State Extension** — calcium nitrate rationale; blossom-end-rot framing; spring bulb rates (Franklin County Center article); pelletized-lime timing; manganese application rates and pH-availability guidance (Torres Quezada, 2024 — vegetable-crop-specific rate, cited as the closest sourced figure available, not separately validated for ornamentals); rose rate (*Roses for North Carolina*, 1994: 0.10–0.20 lb N per 100 sq. ft. every 4 weeks) `added README v4.1`
+- 🌿 **Clemson HGIC** — *Spring-Flowering Bulbs*: a lower bulb rate (1–2 lb 10-10-10 per 100 sq. ft.), shown for comparison `added README v5.4`
+- 🌿 **NC State Extension** — calcium nitrate rationale; blossom-end-rot framing; spring bulb rates (Franklin County Center article); pelletized-lime timing; manganese application rates and pH-availability guidance (Torres Quezada, 2024 — vegetable-crop-specific rate, cited as the closest sourced figure available, not separately validated for ornamentals)
+- 🌿 **NC State Extension, supporting** — Gardener Handbook ch. 16 (sandy soils, okra side-dressings) and ch. 17 (typical organic fertilizer analyses); Vance County *Fertilizer Guide* (every side-dress amount in the app falls in its ranges); Franklin County *Fertilizing Trees in the Landscape* (no fertilizer for newly planted trees) `added README v5.6`
 - 🌿 **Cornell Nutrient Management Spear Program, University of Maryland Extension, Michigan State University Extension** — independently corroborate the manganese pH-availability threshold (~6.5) as general soil chemistry, not tied to any one crop
 - 🌿 **UT Extension** — Program 3 (>50% WIN) application-rate corroboration
 - 🌿 **Waypoint Agronomy Facts 8** — rating labels, units, Buffer pH terminology, K optimum bands by CEC
@@ -337,7 +339,7 @@ Plus the per-crop 426-series vegetable guides (tomatoes, potatoes, sweet corn, b
 
 ## ⚖️ Source Policy
 
-VCE is always primary. UMD Extension and Clemson HGIC are co-primary where VCE is silent. Rutgers NJAES and NC State are supporting sources. Sources outside the Mid-Atlantic land-grant network are not used, **except** for bulk-density/volume-conversion data specifically (Ohio State, NMSU above) — a narrow exception for physical measurements where no closer regional source publishes the equivalent figure, not a general policy change for agronomic recommendations. Where no source meeting this standard exists for a product's bulk density, the calculator shows weight only rather than an estimated volume, and never accepts an MSDS/SDS specific gravity as a substitute (see Vegetable Garden section above).
+VCE comes first; where VCE publications disagree, the newest one is the standard, but never above Virginia DCR limits. Where VCE is silent, sources are used in this order: NC State, Clemson, UMD, Rutgers, Penn State. When two of them disagree, the app follows the higher-ranked one and may show the other for comparison. `changed README v5.5` Sources outside the Mid-Atlantic land-grant network are not used, **except** for bulk-density/volume-conversion data specifically (Ohio State, NMSU above) — a narrow exception for physical measurements where no closer regional source publishes the equivalent figure, not a general policy change for agronomic recommendations. Where no source meeting this standard exists for a product's bulk density, the calculator shows weight only rather than an estimated volume, and never accepts an MSDS/SDS specific gravity as a substitute (see Vegetable Garden section above).
 
 > 📐 **Conformance principle** — trace every figure to the **primary** publication, not a secondary or abridged one. The condensed Soil Test Notes (17/18) describe only Programs 1–2; the full **430-011** defines all three. When program structure or per-application caps are in question, 430-011 is the source of truth.
 
@@ -422,4 +424,8 @@ Virginia Cooperative Extension is a partnership of Virginia Tech, Virginia State
 
 **Changes in `README v5.2` (app v15.8, Jan 1, 2027):** link check of every About-page source. NC State withdrew *Roses for North Carolina*, so the rose stop date now cites UMD Extension ("after early August"); the Franklin County bulb article moved, so its citation now links the new address; four moved links (Rutgers FS626 and FS1220, Ohio State FABE-550, UMD vegetables) now point to their new addresses.
 
+**Changes in `README v5.4` (app v16.0, Jan 1, 2027):** the bulb note, bulb timing card and About page now show Clemson Extension's lower bulb rate (1–2 lb of 10-10-10 per 100 sq. ft.) next to NC State's 4 lb, which the app still uses. The difference is on the soil-scientist list (`Garden_Discrepancy_Log.md`, GD-14). Removed a leftover mention of NC State's withdrawn rose publication.
+
 **Changes in `README v5.1` (app v15.7, Jan 1, 2027):** roses now use VCE's 0.2 lb N per 100 sq. ft. for each monthly application (was 0.15).
+
+**Changes in `README v5.6` (app v16.1, Jan 1, 2027):** every nitrogen product on the Vegetable and Flower Garden forms (both editions) now has an "N % on your bag" box that starts with the typical figure; the amounts and product names follow what the user enters. Bat guano removed. NC State Extension added as a supporting citation where it agrees (side-dress amounts, sandy soils, okra, newly planted trees). Reblooming roses' late-season feeding added to the soil-scientist list (`Garden_Discrepancy_Log.md`, GD-13); organic N% recorded as GD-20.

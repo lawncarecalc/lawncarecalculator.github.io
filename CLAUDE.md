@@ -81,7 +81,11 @@ numbers should never be reused or referenced as if they were valid.
 | **NMSU Cooperative Extension, Guide H-119** | *(Added July 26, 2026)* Determining Amounts of Fertilizer for Small Areas — direct oz/cup bulk density figures for Muriate of Potash (10.0 oz/cup loose), Elemental Sulfur (10.2 oz/cup loose), Langbeinite (11.1 oz/cup loose) |
 | **NC State Extension — Torres Quezada, 2024** | *(Added July 26, 2026)* "The Importance of Manganese in Vegetable Crop Nutrition in North Carolina" — Manganese Sulfate rates (20–25 lbs/acre broadcast, scaled to ~0.05 lbs/100 sq ft), pH-availability thresholds, chelated-Mn alkaline-soil guidance |
 
-**Source policy:** VCE always primary. **Where VCE publications disagree, the most recent one is the standard (user rule, Oct 22, 2026)** — e.g. 430-520 Fall Lawn Care (2025) over 430-011 Lawn Fertilization (2021) for fall timing and amounts. UMD and Clemson co-primary for home garden where VCE is silent. Rutgers FS626 and NC State supporting. Mid-Atlantic Veg Guide principles only. Never cite OSU, UNH, or non-regional extensions. **Exception carved out July 26, 2026: Ohio State Ohioline and NMSU Cooperative Extension are accepted specifically for bulk-density/volume-conversion data, where no closer regional source could be found and the non-.edu sourcing rule's "other universities" allowance applies — this is a narrow exception for physical/density data, not a general policy change for agronomic recommendations.**
+**Source policy (rewritten Jan 1, 2027, user rule):**
+1. **VCE first.** Where VCE publications disagree, the most recent one is the standard (user rule, Oct 22, 2026), but never above DCR limits.
+2. **Where VCE is silent, follow the NonEdu order: NC State, Clemson, UMD, Rutgers, Penn State.** When two of these disagree, the app uses the higher-ranked one; it may show the other for comparison and put the question on the soil-scientist list (as done for bulbs, v16.0).
+3. This replaces the old line "UMD and Clemson co-primary for home garden where VCE is silent; Rutgers FS626 and NC State supporting." Older entries below that call UMD/Clemson co-primary, or say Clemson is "not used for rate calculations," are superseded where they conflict with this order.
+4. Mid-Atlantic Veg Guide: principles only. Other universities are not cited for agronomic advice. **Narrow exception (July 26, 2026): Ohio State Ohioline and NMSU Cooperative Extension for bulk-density/volume figures only**, where no source above publishes one.
 
 **Bulk density sourcing standard (added July 26, 2026):** a product's volume conversion (cups/lbs) is shown ONLY if backed by a named, checkable source meeting the non-.edu rule (VCE, another university Extension, a government agency, or peer-reviewed publication). Where no such source exists, the calculator shows weight only ("weigh for accuracy") rather than an estimated figure. Fabricated/vague citation labels ("Industry sources", "Est. bulk density", "FAO Database" with no specific document) are not acceptable and were purged from the codebase July 26, 2026 — see that session's notes for the full audit.
 
@@ -6795,3 +6799,33 @@ From the round-2 garden audit (`Garden_Content_Audit_Plan.md`, `Garden_Audit_Fin
 - User rule: bulbs need a live (not archived) source, or no guidance. The Franklin County article didn't disappear; it moved to `franklin.ces.ncsu.edu/news/spring-flowering-bulbs/` (HTTP 200, author Charles Mitchell, same text: "Four pounds of fertilizer per 100 sq. ft. will be adequate in both the fall and spring"). The About citation now links there; the archive link is gone. Bulb rate (0.40 lb N/100 sq. ft.) unchanged.
 - Also checked: VCE 426-201 *Flowering Bulbs: Culture and Maintenance* is withdrawn ("no longer available"), so VCE has no live bulb rate. Clemson HGIC *Spring-Flowering Bulbs* (live) gives 1–2 lb 10-10-10 per 100 sq. ft. at fall planting, repeated at spring emergence (0.10–0.20 lb N), half or less of NC State's figure. Source policy ranks Clemson (co-primary) above NC State (supporting); left for the user to decide.
 - Commits v15.8 and v15.9 together.
+
+## v16.0 · 2027-01-01 — Clemson's bulb rate shown for comparison; bulbs on the soil-scientist list (README v5.4)
+
+- User questioned my claim that the source rules favor Clemson over NC State for bulbs. They don't: the general policy line says Clemson is co-primary where VCE is silent, but the June 5 flower decision made NC State + Rutgers the governing bulb sources and set Clemson aside for flower rates. I had quoted the general line and missed the specific one.
+- User decision (options 2 and 3): keep NC State's 0.40 lb N/100 sq. ft.; show Clemson HGIC *Spring-Flowering Bulbs* (1–2 lb 10-10-10 per 100 sq. ft., 0.10–0.20 lb N, fall and spring emergence) in `FLOWER_DEFAULTS.bulb` note, the bulb timing card's at-planting line, and a new About source entry; add to the soil-scientist list.
+- `Garden_Discrepancy_Log.md`: GD-14 rewritten (both rates, decision, soil-scientist question); GD-13 brought up to date (VCE 0.2 rate, UMD early-August cutoff).
+- README: bulb row, Clemson bullet; removed the leftover NC State *Roses for North Carolina* rate mention.
+- Verified: syntax OK; gpart2 58 checks, 1 fail (C15, known).
+- Next: the general source-rule line (discussion with the user).
+
+## Source rule · 2027-01-01 — NonEdu order adopted (no `index.html` change, stays v16.0; README v5.5)
+
+- User rule: "Where VCE is silent, follow the NonEdu order (NC State, Clemson, UMD, Rutgers, Penn State). This is the rule!" Source policy section above rewritten; README Source Policy paragraph rewritten to match.
+- The app's About page has no policy statement, so no app change.
+- Not yet done: recheck existing citations where the app follows UMD or Clemson on a point NC State also covers (waiting on the user).
+
+## Citation recheck · 2027-01-01 — NC State vs. the app's UMD/Clemson/Rutgers citations (no change made)
+
+- Checked under the new source order. NC State agrees or is silent on most points. Differences found (awaiting user decisions): organic product N-P-K (blood meal 13 vs NC State 10; cottonseed 7-3-2 vs 6-4-1.5; feather meal 10 vs 11; bat guano 10-4-2 Rutgers vs Clemson 3-10-1, NC State none); rose late-season (Buncombe County page allows a late boost for reblooming roses vs UMD early-August stop).
+- Could add NC State as supporting citation: sidedress amounts (Vance County table, all app amounts within its ranges), sandy-soil splitting (Gardener Handbook ch. 16), okra, no fertilizer for newly planted trees (Franklin County).
+- Not checked: annual/perennial timing notes, fish emulsion in cool soil, evergreen shallow roots, lawn release-mechanism text (Penn State).
+
+## v16.1 · 2027-01-01 — "N % on your bag" box for every garden nitrogen product; NC State supporting citations; bat guano removed (README v5.6)
+
+- User decisions after the NC State recheck: (1) ask for the N % on the user's own bag instead of choosing one source's figure; every nitrogen product (user chose all, not organic only); box starts with the app's current typical figure (user kept current figures, not NC State's); bat guano removed. (2) Roses keep the early-August stop; the Buncombe late-season point goes on the soil-scientist list (GD-13). (3) NC State added as a supporting citation where it agrees.
+- New: `gdnNPct`, `nPctDefault()`, `nPctFor()`, `nProdBase()`, `nProdName()` (shows "(X% N, from your bag)" when changed), `ceGSetNPct()`, `ceGNPctBuild(keys)` (rebuilds only when the product list changes, so typing keeps focus). Container `#ce-g-npct` / `#ce-g-npct-rows` at the end of step 3 of the shared garden form (both editions, Vegetable and Flower). Shown for synthetic/organic/both/pick; hidden for Note 19 flat rates and complete N-P-K mode (that mode already has "Another grade"). Blank box = typical figure.
+- `gardenNSource()` uses `nPctFor()`; sidedress product name and `vgNName()` use `nProdName()`. Organic dropdown labels now "typically X% N". Shrub tab not changed (it already has a typed-grade option).
+- Citations: sandy-soil note and okra note add NC State Gardener Handbook ch. 16; newly-planted-tree line adds NC State Franklin County; sidedress footnote and seven crop notes say amounts fall within NC State's (Vance County) range. Four About entries added (ch. 16, Vance guide, ch. 17, Franklin trees); Rutgers entry no longer mentions bat guano and notes the figures are typical.
+- `Garden_Discrepancy_Log.md`: GD-13 late-season roses paragraph; new GD-20 organic N content.
+- Verified: syntax clean; gpart2 58 checks, 1 fail (C15, known); new `audit/npct.js` 20/20 (typical values, typed 10% → 4 lb, sidedress follows, focus kept, blank resets, urea 44%, Note 19 no box, flower 12%, CE sample, axe 0, no duplicate ids, no page errors); gaxe 0; lawn ce/part2/safety unchanged.
