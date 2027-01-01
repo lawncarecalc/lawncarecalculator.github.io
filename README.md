@@ -1,6 +1,6 @@
 # 🌱 Soil Test Report Assistant
 
-![Version](https://img.shields.io/badge/version-4.9-2c5f3e) ![Build](https://img.shields.io/badge/build-single%20HTML%20file-3d8b5f) ![Sources](https://img.shields.io/badge/built%20from-VCE%20publications-b8862f) ![Region](https://img.shields.io/badge/region-Virginia%20%C2%B7%20Zone%207b-33688f)
+![Version](https://img.shields.io/badge/version-5.1-2c5f3e) ![Build](https://img.shields.io/badge/build-single%20HTML%20file-3d8b5f) ![Sources](https://img.shields.io/badge/built%20from-VCE%20publications-b8862f) ![Region](https://img.shields.io/badge/region-Virginia%20%C2%B7%20Zone%207b-33688f)
 
 > **No more guessing what to feed your lawn or garden.**
 
@@ -183,31 +183,40 @@ Based on **VCE 452-719 / SPES-687P (Soil Test Note 19)** and **VCE 426-323 / SPE
 
 ### A single-nutrient system, not a blended fertilizer
 
-Vegetable crops vary widely in how much nitrogen they need — a heavy feeder like tomatoes or corn requires several times more than a light feeder like beans or carrots — but a complete N-P-K fertilizer locks all three nutrients into one fixed ratio, so applying enough of it to meet a crop's nitrogen need almost always over- or under-supplies phosphorus and potassium at the same time. Rather than recommending one N-P-K product for the whole bed, this tab addresses each nutrient that's actually low on its own — VCE Note 19's own approach. Pick a crop and one merged panel shows its feeding level, target soil pH, research-based nitrogen default, and sidedress timing together. Choose a nitrogen source (organic or synthetic, always single-nutrient). Phosphorus, potassium, calcium, magnesium, sulfur, and every micronutrient (zinc, manganese, copper, iron, boron) then each get their own row in the results — rating and amount pulled automatically from the Soil Test tab, with a choice between an organic and a synthetic source wherever both exist, so you're never forced to over-apply one nutrient to correct another. Lime is calculated on this same tab, CCE and bag size included.
+Vegetable crops differ in how much nitrogen they need over a season and when they need it, but a complete N-P-K fertilizer locks all three nutrients into one fixed ratio, so applying enough of it to meet a crop's nitrogen need almost always over- or under-supplies phosphorus and potassium at the same time. Rather than recommending one N-P-K product for the whole bed, this tab addresses each nutrient that's actually low on its own — VCE Note 19's own approach. Pick a crop and one merged panel shows its feeding level, target soil pH, research-based nitrogen default, and sidedress timing together. Choose a nitrogen source (organic or synthetic, always single-nutrient). Phosphorus, potassium, calcium (full version, VCE reports by rating), magnesium, sulfur, and every micronutrient (zinc, manganese, copper, iron, boron) then each get their own row in the results — rating and amount pulled automatically from the Soil Test tab, with a choice between an organic and a synthetic source wherever both exist, so you're never forced to over-apply one nutrient to correct another. Lime is calculated on this same tab, CCE and bag size included.
 
 If you have a Waypoint report, enter its "SOIL FERTILITY GUIDELINES" number for each nutrient in that nutrient's own row. **On a Waypoint report the number decides, not the rating** `changed README v4.1`: above 0, the product is sized to it; blank or 0, nothing is added, whatever the rating. (On real reports the numbers didn't follow the ratings: Medium got 0 for magnesium but amounts for sulfur and boron.) VCE reports don't print an equivalent number, so they use VCE Note 19's rating-based flat rates. Medium counts as low only for phosphorus, potassium and magnesium (Note 19); the manganese and boron flat rates apply only at Low. Amounts on the garden, flower and shrub tabs are in pounds and ounces (grams under 1 oz) `changed README v4.1`.
 
-> ⚖️ **Tomatoes and peppers always get the full preplant nitrogen amount, regardless of P/K test level.** VCE Note 19 calls for splitting a *complete fertilizer* in half when soil already tests High/Very High in phosphorus or potassium — the only way to avoid over-applying P/K from a blended product is to reduce the whole dose, nitrogen included. That constraint doesn't exist here: nitrogen is its own separate product, and phosphorus/potassium are each already sized independently (and skipped entirely when adequate) by this tab's own single-nutrient system. So the preplant amount is never split — every crop gets the full amount, then the standard Rutgers FS626 sidedress schedule on top, same as every other crop on this tab.
+> ⚖️ **Tomatoes and peppers always get the full preplant nitrogen amount, regardless of P/K test level.** VCE Note 19 calls for splitting a *complete fertilizer* in half when soil already tests High/Very High in phosphorus or potassium — the only way to avoid over-applying P/K from a blended product is to reduce the whole dose, nitrogen included. That constraint doesn't exist here: nitrogen is its own separate product, and phosphorus/potassium are each already sized independently (and skipped entirely when adequate) by this tab's own single-nutrient system. So the preplant amount is never split — every crop gets the full amount, then the crop's sidedress schedule on top, same as every other crop on this tab.
 
 | Feeding level | Crops |
 | :-- | :-- |
-| **Heavy feeders** | Tomatoes, peppers & eggplant, potatoes, sweet corn, broccoli & cauliflower, beets & Swiss chard, spinach, onions/garlic/shallots |
-| **Medium feeders** | Leafy greens (kale, collards, mustard), lettuce, cucumbers, squash & pumpkins, melons, sweet potatoes, asparagus |
-| **Light feeders** | Beans & peas, carrots, root crops (radishes, turnips, parsnips) |
+Every crop starts from the same preplant rate, **0.2 lb N per 100 sq. ft.** (2 lbs per 1,000), the rate VCE's report gives every vegetable and flower garden (*Soil Test Recommendations for Virginia*, 2026, comments *221–*225) `changed README v5.0`. Feeding levels follow the 2026 VCE crop publications and mainly change the sidedress schedule:
+
+| Feeding level | Crops |
+| :-- | :-- |
+| **Heavy feeders** | Tomatoes, potatoes, sweet corn, broccoli & cauliflower, spinach, lettuce, cucumbers, squash & pumpkins, melons, onions/garlic/shallots |
+| **Medium feeders** | Peppers & eggplant, cabbage, beets & Swiss chard, leafy greens (kale, collards, mustard), beans & peas, sweet potatoes, asparagus |
+| **Light feeders** | Carrots, root crops (radishes, turnips, parsnips) |
 
 ### Sidedress timing
 
 The calculator applies VCE's three-to-four-week timing rule: a nitrogen application has its greatest effect three to four weeks after it is applied. Sidedressing too early pushes vegetative growth at the expense of flowering and fruiting. Crop-specific notes include:
 
-- **Tomatoes & peppers** — sidedress after first fruit set; avoid heavy N before flowering.
-- **Potatoes** — excess N promotes vining over tuber development.
-- **Sweet corn** — sidedress when plants reach 12 inches.
-- **Cucumbers & squash** — sidedress one week after blossoming; repeat three weeks later.
-- **Melons** — sidedressing generally not recommended.
+`changed README v5.0`: timing and the number of sidedressings follow the 2026 VCE crop publications (426-series); amounts per area still come from Rutgers FS626 Table 2 (a question for a soil scientist).
+
+- **Tomatoes** — three sidedressings: 1–2 weeks after the first fruit cluster begins to develop, 2 weeks after the first ripe tomato, and 1 month later.
+- **Peppers** — after the first fruit sets; eggplant is a heavier feeder.
+- **Potatoes** — after tubers begin forming (VCE allows a second).
+- **Sweet corn** — when plants are 12–18 inches tall.
+- **Onions** — 1–2 weeks after bulbs begin to enlarge.
+- **Cucumbers** — one week after blossoming begins. **Squash** — twice, one week after blossoming and again later.
+- **Lettuce** — only if deficiency shows. **Carrots** — only if plants look pale. **Radishes** — none.
+- **Sweet potatoes, asparagus** — general guidance; no VCE or Rutgers publication on hand.
 
 ### Nitrogen sources
 
-Both synthetic and organic sources are available. Calcium nitrate (15.5-0-0) is the preferred synthetic sidedress product — it supplies calcium alongside nitrogen, which helps prevent calcium-related disorders in sensitive crops (blossom end rot and tip burn are primarily caused by inconsistent watering rather than a true soil calcium shortage, so this helps most reliably when soil calcium itself tests low). Organic options include blood meal (medium-rapid release), fish meal, feather meal (slow release), soybean meal, cottonseed meal, poultry manure, and bat guano. VCE Soil Test Note 19's own flat rates (e.g. 5 lbs blood meal per 100 sq. ft.) are offered as a bypass that skips the percentage calculation entirely.
+Both synthetic and organic sources are available. Calcium nitrate (15.5-0-0) also supplies calcium (blossom end rot and tip burn are mainly caused by uneven watering, not a soil calcium shortage). Organic options include blood meal (medium-rapid release), fish meal, feather meal (slow release), soybean meal (7-1.5-2), cottonseed meal (7-3-2), poultry manure, and bat guano. VCE Soil Test Note 19's own flat rates (e.g. 5 lbs blood meal per 100 sq. ft.) are offered as a bypass that skips the percentage calculation entirely.
 
 ### Volume estimates and bulk density
 
@@ -227,14 +236,14 @@ For annual beds, perennial borders, rose gardens, and spring-flowering bulbs. Th
 
 | Type | Default N rate | Key timing rule |
 | :-- | :-- | :-- |
-| Annual flowers | 0.10 lbs/100 sq. ft. preplant | Optional mid-season application at half the preplant amount (UMD) |
-| Perennial flowers | 0.10 lbs/100 sq. ft. spring only | Compost often sufficient once established (UMD) |
-| Roses | 0.15 lbs/100 sq. ft. each month `changed README v4.1` | Six applications, March–August (VCE Note 19); stop by August 15. Rate: middle of NC State's 0.10–0.20 |
-| Spring-flowering bulbs | 0.40 lbs/100 sq. ft. | At planting + at emergence; **never after flowering** |
+| Annual flowers | 0.20 lbs/100 sq. ft. preplant `changed README v5.0` | Optional mid-season application at half the preplant amount |
+| Perennial flowers | 0.20 lbs/100 sq. ft. spring only `changed README v5.0` | Compost often sufficient once established |
+| Roses | 0.20 lbs/100 sq. ft. each month `changed README v5.1` | Six applications, March–August (VCE Note 19); stop by mid-August (NC State). Rate: VCE's report figure for roses |
+| Spring-flowering bulbs | 0.40 lbs/100 sq. ft. | At planting + at emergence (the emergence feeding helps next year's bulbs, not this season's flowers); **never after flowering** |
 
 > 🌼 **Avoid excess nitrogen** — it produces lush foliage at the direct expense of blooms.
 
-**Sources, corrected in README v4.1:** VCE Soil Test Note 19 gives flower *timing* (preplant; roses every month March–August) but no flower *rates*. The annual and perennial rate is from University of Maryland Extension; the rose rate from NC State Extension's *Roses for North Carolina*. Earlier versions showed the full amount for the annual mid-season application and only two rose applications; both were fixed.
+**Sources, corrected in README v4.1:** VCE Soil Test Note 19 gives flower *timing* (preplant; roses every month March–August) but no flower *rates*. Since README v5.0 the annual and perennial rate is the 0.2 lb VCE's report gives flower gardens (University of Maryland suggests 0.1); since README v5.1 the rose rate is VCE's 0.2 too (it was 0.15, the middle of NC State's range); NC State's *Roses for North Carolina* still gives the mid-August stop. Earlier versions showed the full amount for the annual mid-season application and only two rose applications; both were fixed.
 
 ### One form, one extra choice `README v4.6`
 
@@ -408,3 +417,7 @@ Virginia Cooperative Extension is a partnership of Virginia Tech, Virginia State
 > 🌱 *This calculator is not an official VCE product. It is a homeowner tool built from VCE publications for personal use.*
 
 **Changes in `README v4.9` (app v15.4–v15.5, Dec 31, 2026 lawn audit):** cool-season Program 2 September is 0.9 lb, not 1.0 (no source gave 1.0), so tall fescue Program 2 now tops out at 3.4 lb and fine fescue at 1.8; citations that credited VCE 430-520 with amounts it does not give were corrected. The yearly cap for fine fescue, zoysia and centipede is now called VCE's maximum, not a Virginia limit. A report that says "agricultural" lime means either calcitic or dolomitic limestone (VCE Note 1). Lawns: retest about every 3 years. The shopping card follows VCE's own fertilizer ratios for each P and K rating, and Medium P or K now reads "a moderate amount is typically recommended" (VCE Note 1). Numbers on screen are rounded, and plan rows always add up to the total. The About page adds the Urban Nutrient Management Handbook, the DCR Standards and 452-510 as sources, and a note that the tool is not a VCE publication. Full details: `Lawn_Audit_Findings.md`.
+
+**Changes in `README v5.0` (app v15.6, Dec 31, 2026 garden audit):** vegetable and flower gardens start from VCE's 0.2 lb N per 100 sq. ft. (annuals and perennials were 0.1; roses stay 0.15, bulbs 0.4). Feeding levels and sidedress timing follow the 2026 VCE crop publications (tomatoes now get three sidedressings, squash two, onions after bulbing, carrots only if needed); amounts per area still come from Rutgers FS626. A new bed gets all its lime before planting, worked in half deep and half shallow when above 10 lb per 100 sq. ft. (Note 19); established beds stay at 5 lb per application. Low calcium with no lime recommended now gets gypsum (full version, VCE reports). For low sulfur a sulfate form (gypsum) is listed first (Waypoint). Garden pH target is 6.0–7.0. Cottonseed meal is 7-3-2 and soybean meal 7-1.5-2 (FS626 Table 1); the dried cow manure option was removed; nitrate of soda and ammonium nitrate cup figures were corrected. Citations that credited Rutgers or Note 19 with things they don't say were fixed. Full details: `Garden_Audit_Findings.md`.
+
+**Changes in `README v5.1` (app v15.7, Jan 1, 2027):** roses now use VCE's 0.2 lb N per 100 sq. ft. for each monthly application (was 0.15).

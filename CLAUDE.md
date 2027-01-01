@@ -6752,3 +6752,24 @@ The developer's answers to the step 8 form: shopping card follows VCE's table; M
 - Kept: author names of cited publications, and the VCE and Waypoint lab mailing addresses.
 - Verified: none of the removed strings appear anywhere in `git log --all -p` or commit messages; current `index.html` byte-identical before and after; syntax clean.
 - Caveats: anyone else's clone still has the old history; GitHub can serve old commits by their old ID for a while, and GitHub Support can purge cached views on request. A backup of the pre-rewrite history was kept only in this session's workspace.
+
+## v15.6 · 2026-12-31 — garden audit (round 2) fixes (README v5.0)
+
+From the round-2 garden audit (`Garden_Content_Audit_Plan.md`, `Garden_Audit_Findings.md` GF-1–GF-29, `Garden_Discrepancy_Log.md` GD-1–GD-19, `Garden_Claims_Register.xlsx`, `Garden_Calculation_Checks.xlsx`; scripts in `audit/` — `gcapture.js`, `gpart2.js`, `gaxe.js`, `gca.js`). Developer decisions: all plain fixes; follow VCE crop timing; new-bed lime per Note 19, gypsum for low Ca, sulfate first for low S, garden pH 6.0–7.0; N defaults follow VCE and go on the soil-scientist list.
+- **N default:** `CROP_FEEDING_LEVELS` and `FLOWER_DEFAULTS` annual/perennial nPer100 0.20 (VCE guidebook p.91, comments *221–*225). Roses stay 0.15 (F3), bulbs 0.4. Feeding levels per 2026 VCE crop pubs (pepper, cabbage, beet, beans medium; lettuce, cucumber, squash, melon heavy).
+- **`SIDEDRESS_GUIDE`:** VCE 2026 timing and counts (tomato 3, squash 2, onion after bulbing, carrot 0.5 only if needed, lettuce only if deficient, radish none); amounts still FS626 (GD-3 open). Annual mid-season app 1.0 (= half of the new preplant). `SIDEDRESS_DEFAULT` labeled app judgment.
+- **Lime:** `gardenLimeHTML` — preplant beds get everything before planting (`limeMaxPer = Infinity`; above 10 lb/100, half 5 in deep, half top 2 in); established 5 lb per application. Soil Test lime card describes both (no bed-status field there).
+- **Calcium row** in `CE_G_NUTRIENTS` (`fullOnly`, `byRating`, `vg-full`): VCE reports only, gypsum 10 lb/100 sq ft when Ca low and no lime (Note 19). `VG_RATING_ID.Ca = 'st-ca-rating'`.
+- **Sulfur:** gypsum first in `NUTRIENT_AMENDMENTS.S`; elemental sulfur marked not the best choice (Waypoint AF8).
+- **pH:** vegetable/flower 6.0–7.0 (`phHigh`); shrubs/lawn unchanged; Mn/Fe lines keep 6.0–6.8.
+- **Products:** cottonseed 7-3-2, soybean 7-1.5-2 (FS626 Table 1); `dried-cow-manure` removed; nitrate of soda cupsPerLb 1.6; synthetic volume sources = guidebook comment *225; ammonium nitrate 2⅛ cups; NMSU sulfur 9.4 oz/cup.
+- **Text:** OM-credit citations (no Rutgers/Note 19), rose/flower quotes paraphrased, P/K Medium cards, Cu no-rate note, OM target 5–10% (426-323), bulb emergence line, About crop summaries/authors/years, SPES-856NP form wording, "Bulb Booster" and trials removed. Flower season total sums shown rows (GF-24).
+- Verified: syntax 0; gpart2 56/57 (C15 = ENR note in collapsed More options, checked by hand); new C12b, C18–C21 pass; gca Ca row; axe 0 garden screens; lawn tests (ce/part2/p4/safety) unchanged. Changed sentences `v15.6_changed_sentences.md` (293 removed, 302 added templates).
+- Open: GD-3 amounts, light-feeder and rose rates (soil-scientist list); GF-20 10-10-10/5-10-5 volumes; external link check (Chrome). Not committed.
+
+## v15.7 · 2027-01-01 — roses use VCE's rate (README v5.1)
+
+- User decision: roses follow VCE's application rate. `FLOWER_DEFAULTS.rose` and `CROP_FEEDING_LEVELS.rose` nPer100 0.15 → 0.20 (guidebook p.91, Roses code 212); `SIDEDRESS_GUIDE.rose` monthly apps 1.5 → 2.0 lb N/1,000. Notes and the About NC State entry now credit VCE for the rate; NC State kept for the mid-August stop. This supersedes decision F3 (Nov 2, 2026).
+- Cup measures for 10-10-10 / 5-10-5 not added (user decision; GF-20 closed as won't do).
+- Verified: syntax 0; gpart2 new C5b (rose default, urea, 200 sq ft → 13.9 oz × 6) passes; only C15 (known artifact) fails; no page errors.
+- External link check still not done: the Chrome extension didn't connect, the shell proxy blocks the hosts, and the fetch tool only opens URLs already seen in the conversation.
