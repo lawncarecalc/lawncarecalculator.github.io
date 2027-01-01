@@ -6773,3 +6773,25 @@ From the round-2 garden audit (`Garden_Content_Audit_Plan.md`, `Garden_Audit_Fin
 - Cup measures for 10-10-10 / 5-10-5 not added (user decision; GF-20 closed as won't do).
 - Verified: syntax 0; gpart2 new C5b (rose default, urea, 200 sq ft → 13.9 oz × 6) passes; only C15 (known artifact) fails; no page errors.
 - External link check still not done: the Chrome extension didn't connect, the shell proxy blocks the hosts, and the fetch tool only opens URLs already seen in the conversation.
+
+## v15.8 · 2027-01-01 — external link check; withdrawn rose source replaced; archived bulb source (README v5.2)
+
+- Checked all 52 About-page links in the user's Chrome. For each host, fetched from the same site, followed each redirect and read the page title. 48 work.
+- **Broken:**
+  - NC State *Roses for North Carolina*: withdrawn ("no longer available").
+  - NC State Franklin County *Spring Flowering Bulbs*: 404.
+- **Roses:** the stop date now cites UMD Extension, *Rose: Identify and Manage Problems* ("Growing Roses in Maryland"): "Fertilizer should not be applied to roses after early August."
+  - "Stop by August 15 / mid-August" became "after early August" in the flower caution box, `SIDEDRESS_GUIDE.rose`, `FLOWER_DEFAULTS.rose`, `FLOWER_APP_PLAN.rose` (last rows "Early August" / "Stop after early August") and the rose timing card.
+  - About entry replaced. Amounts unchanged.
+- **Bulbs:** no live Extension page gives the 4 lb 10-10-10 per 100 sq. ft. rate; the Wayne and Forsyth County pages give timing only.
+  - The Franklin citation now links the Internet Archive copy (July 17, 2025), which confirms the rate. Its meta line says the page was removed.
+- **Moved links updated:** Rutgers FS626 and FS1220 → extension.rutgers.edu; Ohio State FABE-550 → cfaes.osu.edu; UMD vegetables → `fertilizing-vegetable-gardens`.
+- Confirmed the DCR `nmtmscpfs.pdf` (browser title "Fertility and Fertilizers") is Goatley's slide deck, as cited.
+- Verified: syntax clean; gpart2 58 checks, 1 fail (C15, known); axe 0 on garden screens; no overflow at 380 px.
+- Commit/push was blocked by an automatic safety check this turn; changes are local only until the user asks again.
+
+## v15.9 · 2027-01-01 — bulb source: live link restored (README v5.3)
+
+- User rule: bulbs need a live (not archived) source, or no guidance. The Franklin County article didn't disappear; it moved to `franklin.ces.ncsu.edu/news/spring-flowering-bulbs/` (HTTP 200, author Charles Mitchell, same text: "Four pounds of fertilizer per 100 sq. ft. will be adequate in both the fall and spring"). The About citation now links there; the archive link is gone. Bulb rate (0.40 lb N/100 sq. ft.) unchanged.
+- Also checked: VCE 426-201 *Flowering Bulbs: Culture and Maintenance* is withdrawn ("no longer available"), so VCE has no live bulb rate. Clemson HGIC *Spring-Flowering Bulbs* (live) gives 1–2 lb 10-10-10 per 100 sq. ft. at fall planting, repeated at spring emergence (0.10–0.20 lb N), half or less of NC State's figure. Source policy ranks Clemson (co-primary) above NC State (supporting); left for the user to decide.
+- Commits v15.8 and v15.9 together.

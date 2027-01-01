@@ -1,6 +1,6 @@
 # 🌱 Soil Test Report Assistant
 
-![Version](https://img.shields.io/badge/version-5.1-2c5f3e) ![Build](https://img.shields.io/badge/build-single%20HTML%20file-3d8b5f) ![Sources](https://img.shields.io/badge/built%20from-VCE%20publications-b8862f) ![Region](https://img.shields.io/badge/region-Virginia%20%C2%B7%20Zone%207b-33688f)
+![Version](https://img.shields.io/badge/version-5.3-2c5f3e) ![Build](https://img.shields.io/badge/build-single%20HTML%20file-3d8b5f) ![Sources](https://img.shields.io/badge/built%20from-VCE%20publications-b8862f) ![Region](https://img.shields.io/badge/region-Virginia%20%C2%B7%20Zone%207b-33688f)
 
 > **No more guessing what to feed your lawn or garden.**
 
@@ -238,12 +238,12 @@ For annual beds, perennial borders, rose gardens, and spring-flowering bulbs. Th
 | :-- | :-- | :-- |
 | Annual flowers | 0.20 lbs/100 sq. ft. preplant `changed README v5.0` | Optional mid-season application at half the preplant amount |
 | Perennial flowers | 0.20 lbs/100 sq. ft. spring only `changed README v5.0` | Compost often sufficient once established |
-| Roses | 0.20 lbs/100 sq. ft. each month `changed README v5.1` | Six applications, March–August (VCE Note 19); stop by mid-August (NC State). Rate: VCE's report figure for roses |
+| Roses | 0.20 lbs/100 sq. ft. each month `changed README v5.1` | Six applications, March–early August (VCE Note 19); none after early August (UMD Extension) `changed README v5.2`. Rate: VCE's report figure for roses |
 | Spring-flowering bulbs | 0.40 lbs/100 sq. ft. | At planting + at emergence (the emergence feeding helps next year's bulbs, not this season's flowers); **never after flowering** |
 
 > 🌼 **Avoid excess nitrogen** — it produces lush foliage at the direct expense of blooms.
 
-**Sources, corrected in README v4.1:** VCE Soil Test Note 19 gives flower *timing* (preplant; roses every month March–August) but no flower *rates*. Since README v5.0 the annual and perennial rate is the 0.2 lb VCE's report gives flower gardens (University of Maryland suggests 0.1); since README v5.1 the rose rate is VCE's 0.2 too (it was 0.15, the middle of NC State's range); NC State's *Roses for North Carolina* still gives the mid-August stop. Earlier versions showed the full amount for the annual mid-season application and only two rose applications; both were fixed.
+**Sources, corrected in README v4.1:** VCE Soil Test Note 19 gives flower *timing* (preplant; roses every month March–August) but no flower *rates*. Since README v5.0 the annual and perennial rate is the 0.2 lb VCE's report gives flower gardens (University of Maryland suggests 0.1); since README v5.1 the rose rate is VCE's 0.2 too (it was 0.15, the middle of NC State's range); since README v5.2 the stop date comes from UMD Extension (no rose fertilizer after early August), because NC State has withdrawn *Roses for North Carolina*. Earlier versions showed the full amount for the annual mid-season application and only two rose applications; both were fixed.
 
 ### One form, one extra choice `README v4.6`
 
@@ -318,11 +318,11 @@ Plus the per-crop 426-series vegetable guides (tomatoes, potatoes, sweet corn, b
 
 **Supplementary regional sources** — used only where VCE is silent; all from land-grant Cooperative Extension programs and consistent with VCE on material points:
 
-- 🌿 **UMD Extension** — vegetable N rates by feeding level; organic-matter N credit; annual/perennial flower care; tree & shrub guidance; general water-soluble-fertilizer application method
+- 🌿 **UMD Extension** — vegetable N rates by feeding level; organic-matter N credit; annual/perennial flower care; when to stop feeding roses (after early August); tree & shrub guidance; general water-soluble-fertilizer application method
 - 🌿 **Penn State Extension** — *Turfgrass Fertilization: A Basic Guide* and *Enhanced Efficiency Nitrogen Fertilizers for Turfgrasses* (P. Landschoot): label names for slow-release nitrogen, stabilized urea is quick-release, release mechanisms of coated vs. methylene-urea products `added README v2.4`. Also independently confirms both halves of the organic-matter N credit formula: total N held per 1% organic matter ("Managing Soil Health: Concepts and Practices," C. White) and typical annual mineralization rate ("Nutrient Management to Improve Nitrogen Efficiency and Reduce Environmental Loss," D. Beegle) `added README v2.2`
 - 🌿 **Clemson HGIC** — sidedress guidance; calcium nitrate; tree & shrub timing (ANSI A300)
 - 🌿 **Rutgers NJAES** — FS626 organic fertilizer N% and release rates (NPK content only — not a bulk-density source); FS1220 spring bulbs
-- 🌿 **NC State Extension** — calcium nitrate rationale; blossom-end-rot framing; spring bulb rates; pelletized-lime timing; manganese application rates and pH-availability guidance (Torres Quezada, 2024 — vegetable-crop-specific rate, cited as the closest sourced figure available, not separately validated for ornamentals); rose rate (*Roses for North Carolina*, 1994: 0.10–0.20 lb N per 100 sq. ft. every 4 weeks) `added README v4.1`
+- 🌿 **NC State Extension** — calcium nitrate rationale; blossom-end-rot framing; spring bulb rates (Franklin County Center article); pelletized-lime timing; manganese application rates and pH-availability guidance (Torres Quezada, 2024 — vegetable-crop-specific rate, cited as the closest sourced figure available, not separately validated for ornamentals); rose rate (*Roses for North Carolina*, 1994: 0.10–0.20 lb N per 100 sq. ft. every 4 weeks) `added README v4.1`
 - 🌿 **Cornell Nutrient Management Spear Program, University of Maryland Extension, Michigan State University Extension** — independently corroborate the manganese pH-availability threshold (~6.5) as general soil chemistry, not tied to any one crop
 - 🌿 **UT Extension** — Program 3 (>50% WIN) application-rate corroboration
 - 🌿 **Waypoint Agronomy Facts 8** — rating labels, units, Buffer pH terminology, K optimum bands by CEC
@@ -419,5 +419,7 @@ Virginia Cooperative Extension is a partnership of Virginia Tech, Virginia State
 **Changes in `README v4.9` (app v15.4–v15.5, Dec 31, 2026 lawn audit):** cool-season Program 2 September is 0.9 lb, not 1.0 (no source gave 1.0), so tall fescue Program 2 now tops out at 3.4 lb and fine fescue at 1.8; citations that credited VCE 430-520 with amounts it does not give were corrected. The yearly cap for fine fescue, zoysia and centipede is now called VCE's maximum, not a Virginia limit. A report that says "agricultural" lime means either calcitic or dolomitic limestone (VCE Note 1). Lawns: retest about every 3 years. The shopping card follows VCE's own fertilizer ratios for each P and K rating, and Medium P or K now reads "a moderate amount is typically recommended" (VCE Note 1). Numbers on screen are rounded, and plan rows always add up to the total. The About page adds the Urban Nutrient Management Handbook, the DCR Standards and 452-510 as sources, and a note that the tool is not a VCE publication. Full details: `Lawn_Audit_Findings.md`.
 
 **Changes in `README v5.0` (app v15.6, Dec 31, 2026 garden audit):** vegetable and flower gardens start from VCE's 0.2 lb N per 100 sq. ft. (annuals and perennials were 0.1; roses stay 0.15, bulbs 0.4). Feeding levels and sidedress timing follow the 2026 VCE crop publications (tomatoes now get three sidedressings, squash two, onions after bulbing, carrots only if needed); amounts per area still come from Rutgers FS626. A new bed gets all its lime before planting, worked in half deep and half shallow when above 10 lb per 100 sq. ft. (Note 19); established beds stay at 5 lb per application. Low calcium with no lime recommended now gets gypsum (full version, VCE reports). For low sulfur a sulfate form (gypsum) is listed first (Waypoint). Garden pH target is 6.0–7.0. Cottonseed meal is 7-3-2 and soybean meal 7-1.5-2 (FS626 Table 1); the dried cow manure option was removed; nitrate of soda and ammonium nitrate cup figures were corrected. Citations that credited Rutgers or Note 19 with things they don't say were fixed. Full details: `Garden_Audit_Findings.md`.
+
+**Changes in `README v5.2` (app v15.8, Jan 1, 2027):** link check of every About-page source. NC State withdrew *Roses for North Carolina*, so the rose stop date now cites UMD Extension ("after early August"); the Franklin County bulb article moved, so its citation now links the new address; four moved links (Rutgers FS626 and FS1220, Ohio State FABE-550, UMD vegetables) now point to their new addresses.
 
 **Changes in `README v5.1` (app v15.7, Jan 1, 2027):** roses now use VCE's 0.2 lb N per 100 sq. ft. for each monthly application (was 0.15).
