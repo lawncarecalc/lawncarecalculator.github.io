@@ -1,6 +1,6 @@
 # 🌱 Soil Test Report Assistant
 
-![Version](https://img.shields.io/badge/version-4.8-2c5f3e) ![Build](https://img.shields.io/badge/build-single%20HTML%20file-3d8b5f) ![Sources](https://img.shields.io/badge/built%20from-VCE%20publications-b8862f) ![Region](https://img.shields.io/badge/region-Virginia%20%C2%B7%20Zone%207b-33688f)
+![Version](https://img.shields.io/badge/version-4.9-2c5f3e) ![Build](https://img.shields.io/badge/build-single%20HTML%20file-3d8b5f) ![Sources](https://img.shields.io/badge/built%20from-VCE%20publications-b8862f) ![Region](https://img.shields.io/badge/region-Virginia%20%C2%B7%20Zone%207b-33688f)
 
 > **No more guessing what to feed your lawn or garden.**
 
@@ -69,8 +69,8 @@ Annual N ceilings and per-application limits follow **VCE 430-011 (Tables 2–4)
 
 | Grass | Annual N ceiling | P1 /app | P2 /app | P3 /app |
 | :-- | :-- | :-- | :-- | :-- |
-| Tall fescue / bluegrass / ryegrass | 3.5 lbs/1,000 sq. ft. | 0.7 | 0.9 (1.0 early Sep.) | 1.0 |
-| Fine-leaf fescue | 2.0 lbs/1,000 sq. ft. | 0.7 | 0.9 (1.0 early Sep.) | 1.0 |
+| Tall fescue / bluegrass / ryegrass | 3.5 lbs/1,000 sq. ft. | 0.7 | 0.9 | 1.0 |
+| Fine-leaf fescue | 2.0 lbs/1,000 sq. ft. | 0.7 | 0.9 | 1.0 |
 
 🍂 Primary fertilization window: **September through November**.
 
@@ -102,18 +102,21 @@ Both lawn tabs now adjust the nitrogen plan for two real-world conditions, each 
 
 ## 🛒 What to Look For at the Garden Center &nbsp; `new in app v10.6`
 
-The lawn tabs tell you **what to buy**, not just how to enter it. A "What to look for" card sits at the top of the plan section, before "Build a plan for me." For **Program 1, 2 and 3** it lists the N-P-K ranges to look for and the **grades seen locally** that fit, each with how much to buy for the season and how much to apply in each month, for the lawn size entered in step 1 (lb N ÷ N% × 100 × lawn size ÷ 1,000; per 1,000 sq. ft. if no size is entered). Months that get the same amount are grouped, so a lighter November or spring application shows its real size (for example "32-0-10 — buy ~10.6 lbs for the season; apply ~2.8 lbs in September, October and April or May, ~2.2 lbs in November"). Each program box also shows the months it allows, the amount per month, the most it can deliver in a year, and whether that reaches your target. In **auto mode** the annual nitrogen target is **capped at Virginia's limit** (3.5 lbs tall fescue/bluegrass/ryegrass, 2.0 fine fescue, 4.0 bermuda/St. Augustine, 2.0 zoysia/centipede) and the app says so; **Custom mode is not capped** and only warns. Lawn-tab notes show only the lab you chose (Waypoint or VCE). One **Print shopping guide & plan** button prints the card, the lime plan, and the application plan if one has been built.
+The lawn tabs tell you **what to buy**, not just how to enter it. A "What to look for" card sits at the top of the plan section, before "Build a plan for me." For **Program 1, 2 and 3** it lists the N-P-K ranges to look for and the **grades seen locally** that fit, each with how much to buy for the season and how much to apply in each month, for the lawn size entered in step 1 (lb N ÷ N% × 100 × lawn size ÷ 1,000; per 1,000 sq. ft. if no size is entered). Months that get the same amount are grouped, so a lighter November or spring application shows its real size (for example "32-0-10 — buy ~10.6 lbs for the season; apply ~2.8 lbs in September, October and April or May, ~2.2 lbs in November"). Each program box also shows the months it allows, the amount per month, the most it can deliver in a year, and whether that reaches your target. In **auto mode** the annual nitrogen target is **capped at Virginia's limit** (3.5 lbs tall fescue/bluegrass/ryegrass, 4.0 bermuda/St. Augustine) or **VCE's lower maximum** (2.0 fine fescue, zoysia, centipede) and the app says so; **Custom mode is not capped** and only warns. Lawn-tab notes show only the lab you chose (Waypoint or VCE). One **Print shopping guide & plan** button prints the card, the lime plan, and the application plan if one has been built.
 
-**What narrows the list**
+**What narrows the list** *(changed in README v4.9 / app v15.5: follows VCE's own lawn report comments)*
 
-| Input | Effect |
-| :-- | :-- |
-| P rating High / Very High | Phosphate-free grades only (middle number 0) |
-| P rating Medium | A little P is fine (P₂O₅ up to about half the N); phosphate-free also works |
-| P rating Low, or a new lawn | Starter-type grades with real P (P₂O₅ at least about 40% of the N); VCE suggests roughly 1-2-1 for new lawns, then maintenance after 6–8 weeks |
-| K rating Low | K₂O at least about a quarter of the N |
-| K rating Medium / High | Modest K (up to about a third of the N) / little or none (about a fifth or less) |
-| Grass type and annual N target | Sets the per-application amount; flags programs that cannot reach the target within the season |
+The card now uses the fertilizer ratios VCE prints on its lawn reports for each phosphorus and potassium rating (*Soil Test Recommendations for Virginia*, July 2026, comments 201–209; the same for cool- and warm-season grasses). Each card line cites its comment number.
+
+| P rating | K rating | VCE recommends (existing lawn) | Grades the card keeps |
+| :-- | :-- | :-- | :-- |
+| Low–Medium | Low | 1-1-1, 1-2-2 or 2-1-1 (10-10-10, 5-10-10, 16-8-8) — comment 205 | P₂O₅ and K₂O each at least 0.4 × N |
+| Low–Medium | Medium–Very High | 2-1-1 (16-8-8) — comment 206 | P₂O₅ and K₂O each 0.3–0.75 × N (P at least 0.4) |
+| High–Very High | Low | 2-0-1 or 3-0-1 (22-0-14, 32-0-10, 19-0-7) — comment 207 | P₂O₅ 0, K₂O at least 0.3 × N |
+| High–Very High | Medium–High | phosphorus-free "turf-type" (25-0-7) — comment 208 | P₂O₅ 0, K₂O up to 0.35 × N |
+| Very High | Very High | nitrogen only — comment 209 | P₂O₅ 0, K₂O 0 |
+
+New lawns follow comments 201–204: low or medium P → a 1-2-1 starter (P₂O₅ at least equal to N); low/medium P with very high K → 0-46-0 plus nitrogen-only (or a 1-2-1 starter); high P with low/medium K → 0-0-50 or 0-0-60 plus nitrogen-only (or 2-1-2); both high → nitrogen only. A Waypoint **Optimum** rating is treated as needing no extra P or K, since Waypoint's own recommendation there is 0. Grass type and the annual N target set the per-application amount and flag programs that can't reach the target.
 
 There is **no soil-type selector**. Chesterfield County soils are mostly clay, and sandy soils are farther east.
 
@@ -131,20 +134,20 @@ Per **VCE 430-011, Tables 2–4**. The full publication defines three programs; 
 
 | Program | Slow-release % of total N | Cool-season, per application | Warm-season, per application | Notes |
 | :-- | :-- | :-- | :-- | :-- |
-| 🟡 **Program 1** | < 15% | 0.7 lb N | 0.7 lb N recommended (0.5 in April and August for bermudagrass / St. Augustine); never more than 0.9 lb in one application | Quick-release; more applications needed |
-| 🟢 **Program 2** | 15–49% | 0.9 lb N (up to 1.0 in early September, VCE 430-520) | 1.0 lb N (0.5 in April and August for bermudagrass / St. Augustine) | Slow-release component on the bag |
-| 🔵 **Program 3** | ≥ 50% | 1.0 lb N (VCE 430-520) | Bermudagrass / St. Augustine 1.0–1.5; zoysiagrass / centipedegrass 1.0 | Majority slow-release; fewest applications |
+| 🟡 **Program 1** | < 15% | 0.7 lb N | 0.7 lb N recommended (0.5 in April and August for bermudagrass / St. Augustine); Soil Test Note 18 says never more than 0.9 lb in one application; DCR and SPES-669 say 0.7 | Quick-release; more applications needed |
+| 🟢 **Program 2** | 15–49% | 0.9 lb N (430-011 Table 3; Soil Test Note 17) | 1.0 lb N (0.5 in April and August for bermudagrass / St. Augustine) | Slow-release component on the bag |
+| 🔵 **Program 3** | ≥ 50% | 1.0 lb N (low end of 430-011 Table 4's 1.0–1.5) | Bermudagrass / St. Augustine 1.0–1.5; zoysiagrass / centipedegrass 1.0 | Majority slow-release; fewest applications |
 
 **Months and applications per program (app v11.3).** Each grass and program has its own list of allowed months, one application per month, taken from VCE 430-011 Tables 2–4, plus that program's seasonal limit (a hard cap). The "What to look for" card and the auto plan both use this one table, so they always agree; Custom-plan warnings use it too.
 
 | Grass | Program 1 | Program 2 | Program 3 |
 | :-- | :-- | :-- | :-- |
-| Tall fescue / bluegrass / ryegrass | Sep 0.7, Oct 0.7, Nov 0.7 (opt.), Apr or May 0.5 (opt.) → 2.6 | Early Sep 1.0, Oct 0.9, Nov 0.7 (opt.), Apr or May 0.9 (opt.) → 3.5 | Sep 1.0, Oct 1.0, Apr–Jun 1.0 (opt.); capped at 2.8 |
-| Fine-leaf fescue | Sep 0.7, Apr 0.7 (opt.) → 1.4 | Early Sep 1.0, Apr 0.9 (opt.) → 1.9 | Sep 1.0, Apr or May 1.0 (opt.) → 2.0 |
+| Tall fescue / bluegrass / ryegrass | Sep 0.7, Oct 0.7, Nov 0.7 (opt.), Apr or May 0.5 (opt.) → 2.6 | Sep 0.9, Oct 0.9, Nov 0.7 (opt.), Apr or May 0.9 (opt.) → 3.4 | Sep 1.0, Oct 1.0, Apr–Jun 1.0 (opt.); capped at 2.8 |
+| Fine-leaf fescue | Sep 0.7, Apr 0.7 (opt.) → 1.4 | Sep 0.9, Apr 0.9 (opt.) → 1.8 | Sep 1.0, Apr or May 1.0 (opt.) → 2.0 |
 | Bermuda / St. Augustine | Apr 0.5 (opt.), May–Jul 0.7 each, Aug 0.5 (opt.) → 3.1 | Apr 0.5 (opt.), May–Jul 1.0 each, Aug 0.5 (opt.) → 4.0 | Apr–May 1.5, Jun–Jul 1.5, Aug 1.0 (opt.); capped at 3.2 |
 | Zoysia / centipede | May 0.7, Jul 0.7 (opt.) → 1.4 | May 1.0, Jul 1.0 (opt.) → 2.0 | May 1.0, Jul 1.0 (opt.) → 2.0 |
 
-Amounts are lb N per 1,000 sq. ft.; the number after the arrow is the most the program can deliver in a year. November allows up to 0.7 lb for Programs 1 and 2, following VCE 430-520's "SON" guidance (2025); Program 3 has none (430-011 shows 0). Where VCE publications differ, the calculator follows the most recent one; 430-011 (2021) shows 0.5 for November. The Program 1 spring application is held to 0.5 lb (SPES-670). The plan uses the fewest applications that reach your target (required months first, then optional ones); if no program can reach it (tall fescue at 3.5 lbs, for example), the plan delivers the most it can and says which program comes closest. Never fertilize frozen soil; no warm-season nitrogen after August 15.
+Amounts are lb N per 1,000 sq. ft.; the number after the arrow is the most the program can deliver in a year. November allows up to 0.7 lb for Programs 1 and 2 (Soil Test Note 17; SPES-670; 430-011 shows 0.5); Program 3 has none (430-011 shows 0). Where VCE publications differ, the calculator follows the most recent one, but never above Virginia's DCR limits (decision, Dec 31, 2026). Remaining disagreements between sources are listed in `Lawn_Discrepancy_Log.md`. The Program 1 spring application is held to 0.5 lb (SPES-670). The plan uses the fewest applications that reach your target (required months first, then optional ones); if no program can reach it (tall fescue at 3.5 lbs, for example), the plan delivers the most it can and says which program comes closest. Never fertilize frozen soil; no warm-season nitrogen after August 15.
 
 
 **Two numbers per application, kept separate.** The *recommended* amount (VCE 430-011, Tables 2–4) sizes the plan and the product quantities the app suggests. The *never-exceed* ceiling (Soil Test Notes 17 and 18) drives warnings — in the custom planner an amount between the two shows a soft "above VCE's recommended" note rather than an error. Centipedegrass follows VCE's combined zoysia/centipede column; an earlier flat 0.5 lb limit had no VCE source and was removed (Oct 2026).
@@ -403,3 +406,5 @@ Virginia Cooperative Extension is a partnership of Virginia Tech, Virginia State
 **Declaration of AI assistance:** During the preparation of this tool, the author(s) used Claude (Anthropic) to assist with code generation, content drafting, and document synthesis. After using this tool, the author(s) reviewed and edited the content as needed and take full responsibility for the content of this publication.
 
 > 🌱 *This calculator is not an official VCE product. It is a homeowner tool built from VCE publications for personal use.*
+
+**Changes in `README v4.9` (app v15.4–v15.5, Dec 31, 2026 lawn audit):** cool-season Program 2 September is 0.9 lb, not 1.0 (no source gave 1.0), so tall fescue Program 2 now tops out at 3.4 lb and fine fescue at 1.8; citations that credited VCE 430-520 with amounts it does not give were corrected. The yearly cap for fine fescue, zoysia and centipede is now called VCE's maximum, not a Virginia limit. A report that says "agricultural" lime means either calcitic or dolomitic limestone (VCE Note 1). Lawns: retest about every 3 years. The shopping card follows VCE's own fertilizer ratios for each P and K rating, and Medium P or K now reads "a moderate amount is typically recommended" (VCE Note 1). Numbers on screen are rounded, and plan rows always add up to the total. The About page adds the Urban Nutrient Management Handbook, the DCR Standards and 452-510 as sources, and a note that the tool is not a VCE publication. Full details: `Lawn_Audit_Findings.md`.

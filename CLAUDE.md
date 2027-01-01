@@ -5669,7 +5669,7 @@ stale value leaking between samples.
 
 ## Session Update — August 14, 2026 (v9.7: 'garden' flower prefill replaced with the real "Perennial Beds" report, closing the ENR gap identified last turn)
 
-User supplied the real Waypoint flower report (Lab No. [ID removed], Sample "3-Perennial Beds," same
+User supplied the real Waypoint flower report (Sample "3-Perennial Beds," same
 submission batch/address as the `veggie` sample) to close the one confirmed gap from the previous
 turn — the old `garden` prefill was built from a *different*, untraceable real report (pH 6.4, OM
 11.9%), so it had no sourced ENR value to add.
@@ -5705,7 +5705,7 @@ traceable to real reports on file, with matching ENR values, closing the gap fla
 ### Files
 | Document | Status |
 | :-- | :-- |
-| `index.html` | Replaced the `garden` (flower) prefill sample with the real "Perennial Beds" report (Lab No. [ID removed]) — full field rebuild, including Base Saturation via the %H-helper method and crop-specific `gdnTargets` from the report's own "Perennials" row (v9.7) |
+| `index.html` | Replaced the `garden` (flower) prefill sample with the real "Perennial Beds" report — full field rebuild, including Base Saturation via the %H-helper method and crop-specific `gdnTargets` from the report's own "Perennials" row (v9.7) |
 | `CLAUDE.md` | this entry |
 
 ---
@@ -5781,7 +5781,7 @@ the comparison note and the interpretation card.
 
 ## Session Update — August 15, 2026 (v10.0: corrected "VCE reports do not give a nitrogen figure" — they do, just in a different form)
 
-User supplied a real VCE lawn report (Lab ID [ID removed], [address removed]) showing Note 201:
+User supplied a real VCE lawn report (identifying details removed) showing Note 201:
 *"Using the rate listed in the '0.7' LB. nitrogen column in Table 2 in the note on lawn
 fertilization"* — direct evidence that VCE reports do give nitrogen guidance, contradicting two
 places in the app that stated otherwise.
@@ -6719,3 +6719,28 @@ Capacities above; tall 2.5 lb → P1 4 apps (0.667×3 + 0.5), P2 3 (0.9, 0.9, 0.
 - User request: About & Instructions didn't appear in the Compact Edition. The link existed (`.ce-foot`, bottom of the CE panel) but wasn't noticed. User chose to keep it as a link that opens About in the full version, moved up.
 - Now `.ce-about` sits right under the CE intro, above the example-report buttons: bold "About & Instructions" (`openAboutFromCE()`, unchanged) plus a note "(opens in the full version; use 'Switch to the Compact Edition' at the top to come back)". `.ce-foot` removed; print rule now hides `.ce-about`.
 - Verified (headless Chromium): link visible at the top; click switches to full mode with the About tab active and focus on its tab button; axe 0; no horizontal scroll at 380 px; hidden in CE print; no page errors.
+
+
+## v15.4 · 2026-12-31 — lawn audit, group 1 fixes (README unchanged)
+
+From the round-1 lawn audit (`Lawn_Content_Audit_Plan.md`, `Lawn_Audit_Findings.md`, `Lawn_Discrepancy_Log.md`, `Lawn_Claims_Register.xlsx`, `Lawn_Calculation_Checks.xlsx`; test scripts in `audit/`). Approved by the developer as one block.
+- **F-19:** removed a resident's lab number and street address from an `index.html` comment and from this file (three places). Git history still holds old versions.
+- **D-4:** cool-season Program 2 September back to **0.9 lb** (tall and fine fescue; `VCE_SCHEDULE`, `SPECIES_CONFIG.maxApp` cool P2 1.0 → 0.9). The 1.0 lb "early September" amount was attributed to 430-520, which gives 1.5–2 lb only for ≥50% slow-release products. Yearly maximums now tall P2 **3.4**, fine P2 **1.8**. No program reaches 3.5 for tall fescue; the card says so. Cool table "Higher quality" row 3.0–3.4; P2 column "0.9".
+- **430-520 citations fixed** (About program boxes, plan note, step-3 list, source entry "shade adjustments" removed). November 0.7 now cited to Note 17 and SPES-670; cool Program 3 1.0 lb described as the low end of 430-011 Table 4. Warm quick-release line now says Note 18 gives 0.9 while DCR and SPES-669 give 0.7. Warm-limit hint no longer cites SPES-670. "A single well-timed fall application…" sentence removed.
+- **F-8:** new `capWho(speciesKey)` — "Virginia limit" only for 3.5 (tall) and 4.0 (bermuda); "VCE maximum" for fine fescue, zoysia, centipede (cap banner, plan header, card, Waypoint step-3 notes, CE hint).
+- **F-7/F-17:** new `r2()` (N to 2 decimals), `lbWord()`, `r1()` (product to 0.1 lb with epsilon). Plan rows, plan total, card month amounts and card season total (`sumShownLbs()`) all use `r1`, so rows always add to the total and card = plan. Fixed a pre-existing mismatch where `toFixed` showed 4.3 on the plan but 4.4 on the card.
+- **D-10:** lawn retest "about every 3 years" (How-to step 3, P/K cards, Retesting card/table; lime still 2–3 years per Note 1).
+- **New (from the independent review):** VCE Note 1 says a report's "agricultural" lime means either calcitic or dolomitic is fine. Dropdown option now "Agricultural (either type)"; lime cards and Flower lime message reworded; lime-help box heading "Calcitic limestone." Also fixed the claim that DCR requires zero P/K at High (DCR lists 0.5–1 lb at High, 0 at Very High).
+- **F-13** glossary calcitic lime; **F-15** CEC range 1–12 meq/100g (Note 1); **F-16** single lime application no longer "spaced 1–6 months"; glossary "preplant" limited to gardens; **F-18** `buildAutoSlots` returns an empty plan for goals ≤ 0.
+- **Sources added to About:** 420-350 Urban Nutrient Management Handbook; DCR Standards and Criteria (linked); 452-510 (linked).
+- Verified: syntax clean; Part 2 checks pass (C2 differences are 0.001 lb rounding); card = plan = print; CE = full; custom plan still flags 1.2 lb and 3.6 lb; axe 0 on lawn screens for all three samples. Changed sentences listed in `v15.4_changed_sentences.md`.
+
+## v15.5 · 2026-12-31 — lawn audit, group 2 decisions (README v4.9)
+
+The developer's answers to the step 8 form: shopping card follows VCE's table; Medium wording "A moderate amount is typically recommended"; add the F-20 footer. Not chosen (left as is): F-14 lawn pH, F-10 goal-tier labeling, a DCR per-30-day note.
+- **F-11 shopping card:** `lookForFilter(pRating, kRating, isNew)` now returns `{code, text, pNeed, kNeed, route, test}` from *Soil Test Recommendations for Virginia* (July 2026) lawn comments 201–209, cited on the card. Existing lawns: 205 (P L–M, K L) P/N and K/N ≥ 0.4; 206 (P L–M, K M–VH) P/N 0.4–0.75, K/N 0.3–0.75; 207 (P H–VH, K L) P 0, K/N ≥ 0.3; 208 (P H–VH, K M–H) P 0, K/N ≤ 0.35; 209 (both VH) N only. New lawns: 201/202 P/N ≥ 1.0; 203 0-0-50/60 route (no local grade; counter note); 204 N only. One-rating fallbacks. `pkIsWaypointOptimum(r)`: a Waypoint Optimum (M+) counts as no need. The ratio thresholds are app judgment for "close to" VCE's example ratios.
+- **F-12:** `P_REC`/`K_REC` Medium (M-, M, M+) → "A moderate amount is typically recommended: use a fertilizer with phosphorus/potassium. (VCE Note 1)". New `pkRec(map, rating, isP)` returns "Waypoint rates this Optimum: not needed, but may be used." for a Waypoint Optimum; used at all six lookups. Soil Test lawn Medium card actions point to comments 205–206.
+- **F-20:** footer note "Not a VCE publication…" before the AI disclosure.
+- README v4.9: new card-rules table; program tables show Program 2 September 0.9 and yearly 3.4 / 1.8; November cited to Note 17/SPES-670; cap wording split Virginia/VCE; change note.
+- Verified: syntax 0; part2 C1, C3–C13 pass (C2 only 0.001 rounding); plan rows = totals (5 plans); CE = full; axe 0 on 6 lawn screens; custom-plan safety warnings still fire; card output checked for all P/K combinations incl. new lawns, one-rating cases, Waypoint Optimum (208 + note) vs VCE M+ (206). Sentence diff v15.4→v15.5: 105 removed, 123 added (`v15.5_changed_sentences.md`).
+- Not committed yet. Open: link check (needs Chrome), soil-scientist list in `Lawn_Discrepancy_Log.md`, garden round.
